@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HYPERCORE — Hipercars</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">HYPER<span>CORE</span></div>
+      <nav class="nav-links">
+        <a href="#fleet">Frota</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-lines"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Velocidade. Precisão. Obsessão.</p>
+      <h1 class="hero-title">Máquinas que<br/><span class="accent">desafiam</span> a física</h1>
+      <p class="hero-sub">Os hipercars mais extremos já construídos, reunidos em um só lugar. Escolha o seu.</p>
+      <a href="#fleet" class="btn-primary">Ver Frota</a>
+    </div>
+    <div class="hero-stat-bar">
+      <div class="stat"><span class="stat-num">1600<small>cv</small></span><span class="stat-label">Pico de Potência</span></div>
+      <div class="stat"><span class="stat-num">447<small>km/h</small></span><span class="stat-label">Velocidade Máxima</span></div>
+      <div class="stat"><span class="stat-num">2,5<small>s</small></span><span class="stat-label">0–100 km/h</span></div>
+    </div>
+  </section>
+
+  <!-- FLEET -->
+  <section class="fleet" id="fleet">
+    <div class="section-header">
+      <h2>A Frota</h2>
+      <p>Clique em qualquer carro para conhecer cada detalhe</p>
+    </div>
+    <div class="cars-grid" id="cars-grid">
+      <!-- Preenchido via JS -->
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-text">
+        <p class="eyebrow">Sobre o HYPERCORE</p>
+        <h2>Não são apenas carros.<br/>São declarações.</h2>
+        <p>Hipercars existem além dos limites da engenharia convencional. Cada modelo desta coleção representa anos de obsessão, centenas de horas de túnel de vento, e a vontade de cruzar fronteiras que ninguém ousou cruzar antes.</p>
+        <p>Aqui você encontra fichas técnicas completas, histórias de desenvolvimento e comparativos de performance para os veículos mais rápidos da Terra.</p>
+      </div>
+      <div class="about-visual">
+        <div class="speedometer">
+          <div class="speed-ring"></div>
+          <div class="speed-needle" id="needle"></div>
+          <div class="speed-center">
+            <span id="speed-display">0</span>
+            <small>km/h</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <h2>Entre em Contato</h2>
+      <p>Quer saber mais sobre algum modelo ou agendar um test drive? Fale conosco.</p>
+      <form class="contact-form" onsubmit="handleForm(event)">
+        <input type="text" placeholder="Seu nome" required />
+        <input type="email" placeholder="E-mail" required />
+        <select>
+          <option value="">Modelo de interesse</option>
+          <option>Bugatti Chiron Super Sport</option>
+          <option>Koenigsegg Jesko Absolut</option>
+          <option>Rimac Nevera</option>
+          <option>SSC Tuatara</option>
+          <option>Hennessey Venom F5</option>
+          <option>Pagani Huayra R</option>
+        </select>
+        <textarea placeholder="Mensagem" rows="4"></textarea>
+        <button type="submit" class="btn-primary">Enviar Mensagem</button>
+      </form>
+      <div class="form-success" id="form-success">✓ Mensagem enviada com sucesso!</div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2026 HYPERCORE. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

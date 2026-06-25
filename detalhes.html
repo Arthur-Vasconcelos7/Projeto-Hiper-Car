@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HYPERCORE — Detalhes</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body class="details-page">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit;">HYPER<span>CORE</span></a></div>
+      <nav class="nav-links">
+        <a href="index.html#fleet">← Voltar à Frota</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO DO CARRO -->
+  <section class="car-hero" id="car-hero">
+    <div class="car-hero-overlay"></div>
+    <div class="car-hero-content">
+      <p class="hero-eyebrow" id="car-brand">—</p>
+      <h1 class="hero-title" id="car-name">Carregando...</h1>
+      <p class="hero-sub" id="car-tagline">—</p>
+    </div>
+    <div class="car-hero-stats" id="car-hero-stats">
+      <!-- Preenchido via JS -->
+    </div>
+  </section>
+
+  <!-- DETALHES PRINCIPAIS -->
+  <section class="car-details">
+    <div class="car-details-inner">
+
+      <!-- DESCRIÇÃO -->
+      <div class="detail-block full-width">
+        <h2>Sobre este carro</h2>
+        <p id="car-description" class="detail-description">—</p>
+      </div>
+
+      <!-- FICHA TÉCNICA -->
+      <div class="detail-block">
+        <h3>Ficha Técnica</h3>
+        <div class="specs-table" id="specs-table">
+          <!-- Preenchido via JS -->
+        </div>
+      </div>
+
+      <!-- HISTÓRIA -->
+      <div class="detail-block">
+        <h3>História & Desenvolvimento</h3>
+        <p id="car-history" class="detail-text">—</p>
+      </div>
+
+      <!-- GALERIA DE CORES -->
+      <div class="detail-block full-width">
+        <h3>Cores Disponíveis</h3>
+        <div class="color-gallery" id="color-gallery">
+          <!-- Preenchido via JS -->
+        </div>
+      </div>
+
+      <!-- BARRA DE PERFORMANCE -->
+      <div class="detail-block full-width">
+        <h3>Performance vs. Concorrentes</h3>
+        <div class="perf-bars" id="perf-bars">
+          <!-- Preenchido via JS -->
+        </div>
+      </div>
+
+      <!-- CURIOSIDADES -->
+      <div class="detail-block full-width">
+        <h3>Curiosidades</h3>
+        <ul class="facts-list" id="facts-list">
+          <!-- Preenchido via JS -->
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRÓXIMO CARRO -->
+  <section class="next-car" id="next-car-section">
+    <p class="eyebrow">Próximo na frota</p>
+    <h2 id="next-car-name">—</h2>
+    <a href="#" id="next-car-link" class="btn-primary">Ver Detalhes</a>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2026 HYPERCORE. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Inicializa página de detalhes
+    window.addEventListener('DOMContentLoaded', loadCarDetails);
+  </script>
+</body>
+</html>
